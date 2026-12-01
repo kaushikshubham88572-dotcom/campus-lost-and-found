@@ -1,0 +1,5 @@
+item_id,item,category,location,status
+LF101,Black Wallet,Personal,Library,Claimed
+LF102,Scientific Calculator,Academic,PLH Block,Unclaimed
+LF103,USB Drive,Electronics,Hostel Block B,Unclaimed
+LF104,Notebook,Academic,Academic Block,Claimed
