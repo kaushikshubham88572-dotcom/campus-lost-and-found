@@ -54,7 +54,7 @@ python test_lost_and_found.py
 - Shubham Kaushik (S26CSEU3248)
 - Satakshi Pal (S26CSEU3295)
 - Aryan Yadav (S26CSEU3260)
-- Latika Nagar (S26CSEU3297)
+- Latika Nagar(S26CSEU3297)
 - Jiya Singh (S26CSEU3243)
 
 ## Future improvements
