@@ -1,4 +1,4 @@
-# Campus Lost & Found Management System
+ # Campus Lost & Found Management System
 
 A menu-driven Python program that lets students record found items on campus, search existing records and track whether an item has been claimed. Records are stored in a CSV file, so data stays available after the program closes.
 
